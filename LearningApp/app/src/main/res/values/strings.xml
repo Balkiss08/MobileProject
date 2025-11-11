@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Language Learning</string>
+    <string name="app_slogan">Apprenez une nouvelle langue facilement</string>
+    <string name="app_logo">Logo de l\'application</string>
+
+    <!-- Boutons -->
+    <string name="se_connecter">SE CONNECTER</string>
+    <string name="creer_compte">CRÉER UN COMPTE</string>
+    <string name="se_deconnecter">SE DÉCONNECTER</string>
+
+    <!-- Champs -->
+    <string name="email">Email</string>
+    <string name="mot_de_passe">Mot de passe</string>
+    <string name="nom">Nom</string>
+    <string name="prenom">Prénom</string>
+    <string name="telephone">Téléphone</string>
+
+    <!-- Messages -->
+    <string name="bienvenue">Bienvenue</string>
+    <string name="connexion_reussie">Connexion réussie !</string>
+    <string name="compte_cree">Compte créé avec succès !</string>
+</resources>
